@@ -53,3 +53,34 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Data: re-downloaded by Snakemake
+data/
+*.laz
+*.las
+*.tif
+
+# Large outputs: published through GitHub Releases / Zenodo
+outputs/*.gpkg
+outputs/*.parquet
+
+# Snakemake
+.snakemake/
+
+# Quarto (keep _freeze/ committed; the freeze setting reads it)
+/.quarto/
+_site/
+
+# Python, if used
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pixi/
+
+# Field photos before location data and faces are reviewed
+field/photos/raw/
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
